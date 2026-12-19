@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E4"/>
+      <stop offset="60%" stop-color="#EDE3D2"/>
+      <stop offset="100%" stop-color="#E2D3BA"/>
+    </linearGradient>
+    <linearGradient id="archGlow" x1="300" y1="110" x2="300" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F1E8D8" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bgHero)"/>
+  <!-- Subtle Kawung corners -->
+  <g stroke="#B8924A" stroke-opacity="0.16" stroke-width="1.2">
+    <circle cx="80" cy="80" r="36"/>
+    <circle cx="520" cy="80" r="36"/>
+    <circle cx="80" cy="720" r="36"/>
+    <circle cx="520" cy="720" r="36"/>
+  </g>
+  <!-- Pendopo / Gunungan Minimalist Arch -->
+  <path d="M105 710V310C105 185 200 105 300 78C400 105 495 185 495 310V710H105Z" fill="url(#archGlow)" stroke="#B8924A" stroke-width="1.5"/>
+  <path d="M125 695V315C125 205 212 130 300 104C388 130 475 205 475 315V695" stroke="#B8924A" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Stylized Minimalist Couple Silhouette in Kebaya & Beskap -->
+  <!-- Groom (left) -->
+  <circle cx="242" cy="312" r="34" fill="#2A211B" fill-opacity="0.86"/>
+  <path d="M210 296C216 276 266 276 272 296" stroke="#B8924A" stroke-width="2" fill="none"/>
+  <path d="M174 695L188 420C192 380 218 360 242 360C266 360 292 380 296 420L304 695H174Z" fill="#2A211B" fill-opacity="0.88"/>
+  <path d="M242 362V480" stroke="#B8924A" stroke-width="1.6"/>
+  <!-- Bride (right) -->
+  <circle cx="352" cy="326" r="31" fill="#6B4226" fill-opacity="0.86"/>
+  <!-- Sanggul & Melati accent -->
+  <circle cx="378" cy="324" r="14" fill="#6B4226" fill-opacity="0.86"/>
+  <circle cx="376" cy="316" r="3.5" fill="#FAF7F2"/>
+  <circle cx="383" cy="324" r="3.5" fill="#FAF7F2"/>
+  <circle cx="377" cy="332" r="3.5" fill="#FAF7F2"/>
+  <path d="M294 695L304 432C308 394 330 374 352 374C374 374 396 394 402 432L420 695H294Z" fill="#D8C8AE" stroke="#B8924A" stroke-width="1.5"/>
+  <!-- Soft Jasmine Garland Line -->
+  <path d="M324 392C338 418 366 418 380 392" stroke="#FAF7F2" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Minimalist Gunungan Crown Top -->
+  <path d="M300 44L312 66L300 78L288 66L300 44Z" fill="#B8924A" fill-opacity="0.75"/>
+  <text x="300" y="756" text-anchor="middle" fill="#6B4226" font-family="Georgia, serif" font-size="16" letter-spacing="5">SEKAR &amp; ARYA</text>
+</svg>

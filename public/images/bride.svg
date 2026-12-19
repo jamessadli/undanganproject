@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" fill="none">
+  <rect width="600" height="750" fill="#F3ECE1"/>
+  <rect x="28" y="28" width="544" height="694" rx="272" stroke="#B8924A" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="42" y="42" width="516" height="666" rx="258" stroke="#B8924A" stroke-opacity="0.25" stroke-width="1"/>
+  <!-- Minimalist Javanese Bride Portrait -->
+  <circle cx="300" cy="285" r="56" fill="#6B4226" fill-opacity="0.82"/>
+  <!-- Sanggul -->
+  <circle cx="348" cy="286" r="22" fill="#6B4226" fill-opacity="0.82"/>
+  <circle cx="348" cy="272" r="5" fill="#FAF7F2"/>
+  <circle cx="358" cy="284" r="5" fill="#FAF7F2"/>
+  <circle cx="350" cy="297" r="5" fill="#FAF7F2"/>
+  <!-- Kebaya Bust -->
+  <path d="M180 650C188 475 232 390 300 390C368 390 412 475 420 650H180Z" fill="#DFD1BA" stroke="#B8924A" stroke-width="1.6"/>
+  <path d="M262 405L300 505L338 405" stroke="#B8924A" stroke-width="1.5" fill="none"/>
+  <text x="300" y="688" text-anchor="middle" fill="#6B4226" font-family="Georgia, serif" font-size="16" letter-spacing="4">SEKAR AYU</text>
+</svg>

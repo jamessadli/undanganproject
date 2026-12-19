@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" fill="none">
+  <rect width="600" height="750" fill="#F3ECE1"/>
+  <rect x="28" y="28" width="544" height="694" rx="272" stroke="#B8924A" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="42" y="42" width="516" height="666" rx="258" stroke="#B8924A" stroke-opacity="0.25" stroke-width="1"/>
+  <!-- Minimalist Javanese Groom Portrait -->
+  <circle cx="300" cy="276" r="56" fill="#2A211B" fill-opacity="0.88"/>
+  <!-- Blangkon subtle line -->
+  <path d="M244 264C260 222 340 222 356 264" stroke="#B8924A" stroke-width="2.5" fill="none"/>
+  <!-- Beskap Bust -->
+  <path d="M168 650C178 468 228 386 300 386C372 386 422 468 432 650H168Z" fill="#2A211B" fill-opacity="0.88"/>
+  <path d="M300 386V560" stroke="#B8924A" stroke-width="2"/>
+  <circle cx="300" cy="435" r="3" fill="#B8924A"/>
+  <circle cx="300" cy="465" r="3" fill="#B8924A"/>
+  <circle cx="300" cy="495" r="3" fill="#B8924A"/>
+  <text x="300" y="688" text-anchor="middle" fill="#6B4226" font-family="Georgia, serif" font-size="16" letter-spacing="4">ARYA WICAKSANA</text>
+</svg>

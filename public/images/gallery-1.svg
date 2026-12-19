@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EFE6D5"/>
+  <!-- Pendopo Pillars -->
+  <rect x="90" y="80" width="22" height="440" fill="#6B4226" fill-opacity="0.28"/>
+  <rect x="688" y="80" width="22" height="440" fill="#6B4226" fill-opacity="0.28"/>
+  <path d="M60 110L400 34L740 110" stroke="#B8924A" stroke-width="2"/>
+  <line x1="60" y1="520" x2="740" y2="520" stroke="#B8924A" stroke-opacity="0.6" stroke-width="1.5"/>
+  <!-- Couple Walking Together -->
+  <circle cx="352" cy="240" r="28" fill="#2A211B" fill-opacity="0.84"/>
+  <path d="M312 520L322 308C326 286 378 286 382 308L392 520H312Z" fill="#2A211B" fill-opacity="0.84"/>
+  <circle cx="446" cy="252" r="25" fill="#6B4226" fill-opacity="0.82"/>
+  <path d="M402 520L412 318C416 296 476 296 480 318L490 520H402Z" fill="#D8C8AE" stroke="#B8924A" stroke-width="1.5"/>
+  <!-- Joined hands -->
+  <path d="M380 375C394 392 404 392 416 375" stroke="#B8924A" stroke-width="2" stroke-linecap="round"/>
+  <text x="400" y="564" text-anchor="middle" fill="#6B4226" font-family="Georgia, serif" font-size="16" letter-spacing="4">PENDOPO AGUNG YOGYAKARTA</text>
+</svg>
