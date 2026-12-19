@@ -144,10 +144,10 @@ export const weddingConfig = {
         accountHolder: "James Sadli",
       },
       {
-        id: "blu",
-        bankName: "BLU BCA Digital",
-        accountNumber: "003889205247",
-        accountHolder: "Adis Putri Sabililah",
+        id: "mandiri",
+        bankName: "Mandiri",
+        accountNumber: "1200013233882",
+        accountHolder: "James sadli",
       },
     ],
     physicalAddress: {
