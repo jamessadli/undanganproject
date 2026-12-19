@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { AudioControl } from './components/AudioControl';
 import { ClosingFooter } from './components/ClosingFooter';
@@ -12,6 +12,10 @@ import { HeroCountdown } from './components/HeroCountdown';
 import { RsvpSection } from './components/RsvpSection';
 import { weddingConfig } from './data/weddingConfig';
 
+const AdminLinkGenerator = lazy(() =>
+  import('./components/AdminLinkGenerator').then((m) => ({ default: m.AdminLinkGenerator }))
+);
+
 function getGuestNameFromUrl(fallbackName) {
   const params = new URLSearchParams(window.location.search);
   const rawName = params.get('to');
@@ -21,6 +25,8 @@ function getGuestNameFromUrl(fallbackName) {
 }
 
 export function App() {
+  const isAdminRoute = window.location.pathname.replace(/\/+$/, '') === '/admin';
+
   const guestName = useMemo(
     () => getGuestNameFromUrl(weddingConfig.cover.defaultGuestName),
     []
@@ -31,12 +37,30 @@ export function App() {
   const audioRef = useRef(null);
 
   useEffect(() => {
+    if (isAdminRoute) {
+      document.body.style.overflow = '';
+      return undefined;
+    }
     // Lock body scroll while cover curtain is closed
     document.body.style.overflow = isOpened ? '' : 'hidden';
     return () => {
       document.body.style.overflow = '';
     };
-  }, [isOpened]);
+  }, [isOpened, isAdminRoute]);
+
+  if (isAdminRoute) {
+    return (
+      <Suspense
+        fallback={
+          <div className="min-h-screen bg-[#FAF7F2] flex items-center justify-center text-sm text-[#5C4D42]">
+            Memuat generator link...
+          </div>
+        }
+      >
+        <AdminLinkGenerator />
+      </Suspense>
+    );
+  }
 
   async function handleOpenInvitation() {
     setIsOpened(true);
